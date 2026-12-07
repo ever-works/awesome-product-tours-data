@@ -1,0 +1,13 @@
+name: "PLG OS"
+description: "PLG OS is a no-code platform for adding personalized in-app experiences to a SaaS product: onboarding flows and product tours, checklists, in-app help and assistance, feedback surveys, and loyalty and gamification widgets. It is aimed at product and growth teams running product-led growth. Pricing is freemium, with a free tier and paid plans by monthly tracked users."
+source_url: "https://www.plgos.com/"
+category: "Onboarding & Product Tour SaaS"
+tags:
+  - "freemium"
+  - "no-code"
+  - "user-onboarding"
+  - "in-app-messaging"
+  - "checklists"
+icon_url: "https://icons.duckduckgo.com/ip3/www.plgos.com.ico"
+markdown: "## Pricing\n\nFreemium. Free tier (100 monthly tracked users, 1 component); Starter $49/month; Growth $149/month; Enterprise on request.\n\n## Links\n\n- Website: <https://www.plgos.com/>\n- Pricing: <https://www.plgos.com/pricing>\n"
+updated_at: "2026-11-30 21:10"
