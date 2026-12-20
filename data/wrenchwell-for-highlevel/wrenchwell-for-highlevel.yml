@@ -1,0 +1,9 @@
+name: "Wrenchwell for HighLevel"
+description: "Your CRM already books the visits. Wrenchwell runs the day after the booking: bookings become jobs, a dispatch board assigns them, technicians open a personal link on their phone, send On my way texts, tick checklists, add photos and get a signature. Every finished visit leaves a PDF report."
+source_url: "https://hl.greatwork.company/jobs/"
+category: "Checklists & Tooltips"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/hl.greatwork.company.ico"
+markdown: "## Pricing\n\n14-day free trial with up to 15 technicians, then Crew $129/mo (up to 5 technicians), Team $249/mo (up to 15) or Fleet $449/mo (up to 40) per business account. Yearly $1,290, $2,490 or $4,490. Office users who only dispatch are not counted.\n\n## Links\n\n- Website: <https://hl.greatwork.company/jobs/>\n- Pricing: <https://hl.greatwork.company/jobs/>\n"
+updated_at: "2026-12-20 15:06"
