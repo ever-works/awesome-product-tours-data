@@ -1,0 +1,13 @@
+name: "Click Demo"
+description: "Click Demo is an open-source JavaScript player for clickable product demos on a landing page. Developers write the screens in HTML, or use screenshots, and host the files on their own site. It has no dependencies, shows a small credit link under the demo, and is distributed under the MIT license."
+source_url: "https://github.com/ChrisWu132/clickable-product-demo"
+category: "Interactive Demos"
+tags:
+  - "open-source"
+  - "mit"
+  - "javascript"
+  - "self-hosted"
+  - "interactive-demo"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/ChrisWu132/clickable-product-demo>\n- Live demo: <https://chriswu132.github.io/clickable-product-demo/>\n\nLicense: MIT.\n"
+updated_at: "2026-12-30 00:00"
